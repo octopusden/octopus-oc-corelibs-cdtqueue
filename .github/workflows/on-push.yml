@@ -2,7 +2,7 @@ name: On push, deploying to Test
 on: [push]
 jobs:
   run-build-and-deploy:
-    uses: octopusden/octopus-base/.github/workflows/common-py-build-deploy.yml@v3.7.0
+    uses: octopusden/octopus-base/.github/workflows/common-py-build-deploy.yml@v3.7.1
     with:
       process_env: Test
       python_versions: "3"
